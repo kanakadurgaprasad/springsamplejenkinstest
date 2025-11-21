@@ -7,6 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class JenkinstestApplication {
 
 	public static void main(String[] args) {
+		System.out.print("Hellow World");
 		SpringApplication.run(JenkinstestApplication.class, args);
 	}
 
